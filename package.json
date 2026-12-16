@@ -1,0 +1,50 @@
+{
+  "name": "agent-code-graph",
+  "version": "0.1.0",
+  "description": "Local code symbol graph and MCP server for AI coding agents. Any tree-sitter language, no daemon, no telemetry.",
+  "type": "module",
+  "license": "MIT",
+  "author": "NHTanvir",
+  "bin": {
+    "agent-code-graph": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "queries",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run",
+    "docs": "node --experimental-strip-types scripts/gen-cli-docs.ts",
+    "docs:check": "node --experimental-strip-types scripts/gen-cli-docs.ts --check"
+  },
+  "dependencies": {
+    "web-tree-sitter": ">=0.27.2 <0.28"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@types/node": "22.20.8",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "code-graph",
+    "tree-sitter",
+    "repo-map",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "gemini-cli"
+  ]
+}
